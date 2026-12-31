@@ -1,6 +1,6 @@
 # Coffee for Omarchy
 
-A dark coffee theme for [Omarchy](https://omarchy.org/). It has near-black espresso backgrounds, oat milk text and caramel accents. Six of the seven wallpapers have a silent intro that settles into the desktop image.
+A dark coffee theme for [Omarchy](https://omarchy.org/). It has near-black espresso backgrounds, oat milk text and caramel accents. Each of the seven wallpapers has a silent intro that settles into the desktop image.
 
 ![The seven wallpapers of Coffee](screenshots/gallery.webp)
 
@@ -25,7 +25,7 @@ For the light version, open [Coffee Day](https://github.com/bjarneo/omarchy-coff
 | [Moka](backgrounds/1-moka.webp) | A moka pot as large as a mountain stands behind dark pine hills. | A fire lights the metal from below, and steam rises into the clouds. [Play](backgrounds/intros/1-moka.mp4) |
 | [Crema](backgrounds/2-crema.webp) | A wave of black coffee rises in front of the moon. | A low swell grows into the wave, and light shines through the crema. [Play](backgrounds/intros/2-crema.mp4) |
 | [Pour](backgrounds/3-pour.webp) | A waterfall of coffee falls into a dark canyon. | The first coffee runs over the edge, falls and breaks into foam. [Play](backgrounds/intros/3-pour.mp4) |
-| [Slow Rain](backgrounds/4-slow-rain.webp) | A cat sleeps beside a lamp and a cup in a window seat. | This wallpaper has no intro. |
+| [Slow Rain](backgrounds/4-slow-rain.webp) | A cat sleeps beside a lamp and a cup in a window seat. | A car passes in the rain, and the cat yawns and falls asleep. [Play](backgrounds/intros/4-slow-rain.mp4) |
 | [Last Call](backgrounds/5-last-call.webp) | One small coffee bar is open in an empty wet street. | The street lamps come on in the fog, and the rain stops. [Play](backgrounds/intros/5-last-call.mp4) |
 | [Highland](backgrounds/6-highland.webp) | A drying house stands on a coffee slope after sunset. | The fog leaves the valley, and smoke rises from the roof. [Play](backgrounds/intros/6-highland.mp4) |
 | [Roaster](backgrounds/7-roaster.webp) | An old drum roaster stands in a dark brick hall. | The fire starts, the sight glass glows, and the arm turns the beans. [Play](backgrounds/intros/7-roaster.mp4) |
@@ -36,7 +36,7 @@ For a wide screen, open the [`ultrawide` release](https://github.com/bjarneo/oma
 
 ## Preview
 
-[![Coffee with open programs](preview.png)](preview.png)
+[![Coffee with btop, Pixeltop and Cliamp on the Moka wallpaper](preview.png)](preview.png)
 
 ## Credits
 
